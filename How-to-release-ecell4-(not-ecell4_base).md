@@ -3,7 +3,8 @@
 1. Create release with GitHub releases
 
 ## PyPI
-1. pip install twine
-1. python setup.py sdist
-1. twine upload dist/*
+1. [github actions](https://github.com/ecell/ecell4/blob/master/.github/workflows/release.yml) automatically upload the wheels
+
+## conda-forge
+
 
